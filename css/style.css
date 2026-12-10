@@ -506,8 +506,7 @@ h3 {
 }
 /* BibTeX blocks (native details/summary, no JavaScript needed) */
 details.bibtex {
-    display: inline-block;
-    vertical-align: middle;
+    display: inline;
 }
 
 details.bibtex summary {
@@ -537,6 +536,7 @@ details.bibtex[open] summary {
 }
 
 details.bibtex pre {
+    display: block;
     margin-top: 0.5rem;
     padding: 0.6rem 0.8rem;
     font-size: 0.75rem;
