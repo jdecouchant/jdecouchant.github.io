@@ -58,3 +58,12 @@ document.addEventListener('DOMContentLoaded', () => {
         yearSpan.textContent = new Date().getFullYear();
     }
 });
+
+// BibTeX toggles (publications page)
+document.addEventListener('click', (e) => {
+    const btn = e.target.closest('.bibtex-toggle');
+    if (!btn) return;
+    e.preventDefault();
+    const pre = btn.closest('.pub-details').querySelector('pre.bibtex');
+    if (pre) pre.hidden = !pre.hidden;
+});

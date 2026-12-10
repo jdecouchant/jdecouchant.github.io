@@ -504,3 +504,15 @@ h3 {
         margin: 0 auto;
     }
 }
+/* BibTeX blocks */
+pre.bibtex {
+    margin-top: 0.5rem;
+    padding: 0.6rem 0.8rem;
+    font-size: 0.75rem;
+    line-height: 1.4;
+    white-space: pre-wrap;
+    word-break: break-word;
+    background-color: var(--border-color);
+    border-radius: 4px;
+    user-select: all;
+}
