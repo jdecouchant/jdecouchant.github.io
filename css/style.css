@@ -547,3 +547,33 @@ details.bibtex pre {
     border-radius: 4px;
     user-select: all;
 }
+
+/* Publications table of contents */
+.pub-toc ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem 0.6rem;
+    margin: 0 0 2rem 0;
+    padding: 0;
+}
+
+.pub-toc a {
+    display: inline-block;
+    font-size: 0.85rem;
+    padding: 0.2rem 0.7rem;
+    border: 1px solid var(--border-color);
+    border-radius: 999px;
+    color: var(--primary-color);
+    transition: all 0.2s;
+}
+
+.pub-toc a:hover {
+    background-color: var(--primary-color);
+    color: #fff;
+    border-color: var(--primary-color);
+}
+
+#publications h3[id] {
+    scroll-margin-top: 110px;
+}
