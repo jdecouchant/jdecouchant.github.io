@@ -235,7 +235,7 @@ h3 {
 /* About Section */
 .about-content {
     display: flex;
-    align-items: center;
+    align-items: flex-start;
     gap: 3rem;
 }
 
@@ -504,8 +504,39 @@ h3 {
         margin: 0 auto;
     }
 }
-/* BibTeX blocks */
-pre.bibtex {
+/* BibTeX blocks (native details/summary, no JavaScript needed) */
+details.bibtex {
+    display: inline-block;
+    vertical-align: middle;
+}
+
+details.bibtex summary {
+    list-style: none;
+    cursor: pointer;
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    display: inline-block;
+    color: var(--primary-color);
+    border: 1px solid var(--border-color);
+    padding: 0 4px;
+    border-radius: 3px;
+    line-height: 1.6;
+    transition: all 0.2s;
+}
+
+details.bibtex summary::-webkit-details-marker {
+    display: none;
+}
+
+details.bibtex summary:hover,
+details.bibtex[open] summary {
+    background-color: var(--primary-color);
+    color: #fff;
+    border-color: var(--primary-color);
+}
+
+details.bibtex pre {
     margin-top: 0.5rem;
     padding: 0.6rem 0.8rem;
     font-size: 0.75rem;
