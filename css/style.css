@@ -574,6 +574,20 @@ details.bibtex pre {
     border-color: var(--primary-color);
 }
 
+/* Section headings: larger, coloured and banded so they stand out from paper titles */
 #publications h3[id] {
     scroll-margin-top: 110px;
+    margin: 3.5rem 0 1.25rem;
+    padding: 0.6rem 1rem;
+    font-size: 1.4rem;
+    font-weight: 700;
+    line-height: 1.3;
+    color: var(--primary-color);
+    background-color: var(--card-bg);
+    border-left: 5px solid var(--accent-color);
+    box-shadow: 0 1px 4px var(--shadow-color);
+}
+
+#publications .pub-toc + h3[id] {
+    margin-top: 2rem;
 }
